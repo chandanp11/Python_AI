@@ -1,0 +1,5 @@
+#!/Users/chandanp/mydata/code/Python_AI/venv/bin/python3.12
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()

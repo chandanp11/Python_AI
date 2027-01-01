@@ -1,0 +1,220 @@
+{
+  "name": "asttokens",
+  "version": "3.0.2",
+  "build": "py312hca03da5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "asttokens-3.0.2-py312hca03da5_0.conda",
+  "md5": "ae8ce38060f41a056d134b9411ae1d1c",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/asttokens-3.0.2-py312hca03da5_0.conda",
+  "sha256": "1f65469d9392bdf1fc48802f762f92a68bf0ab28a67ebd9f0273d4f3626eb410",
+  "depends": [
+    "python >=3.12,<3.13.0a0"
+  ],
+  "constrains": [
+    "astroid >=2,<5"
+  ],
+  "license": "Apache-2.0",
+  "license_family": "Apache",
+  "timestamp": 1793025352900,
+  "size": 77505,
+  "_requested_specs": [],
+  "package_tarball_full_path": "/Users/chandanp/miniconda3/pkgs/asttokens-3.0.2-py312hca03da5_0.conda",
+  "extracted_package_dir": "/Users/chandanp/miniconda3/pkgs/asttokens-3.0.2-py312hca03da5_0",
+  "files": [
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/INSTALLER",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/METADATA",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/RECORD",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/REQUESTED",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/WHEEL",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/direct_url.json",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/licenses/LICENSE",
+    "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/top_level.txt",
+    "lib/python3.12/site-packages/asttokens/__init__.py",
+    "lib/python3.12/site-packages/asttokens/__pycache__/__init__.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/astroid_compat.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/asttokens.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/line_numbers.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/mark_tokens.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/util.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/__pycache__/version.cpython-312.pyc",
+    "lib/python3.12/site-packages/asttokens/astroid_compat.py",
+    "lib/python3.12/site-packages/asttokens/asttokens.py",
+    "lib/python3.12/site-packages/asttokens/line_numbers.py",
+    "lib/python3.12/site-packages/asttokens/mark_tokens.py",
+    "lib/python3.12/site-packages/asttokens/py.typed",
+    "lib/python3.12/site-packages/asttokens/util.py",
+    "lib/python3.12/site-packages/asttokens/version.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "8b3567b29654e6e9a60ab50fde2c317899152790acadaab7868a708bf931c3d3",
+        "size_in_bytes": 5713,
+        "sha256_in_prefix": "8b3567b29654e6e9a60ab50fde2c317899152790acadaab7868a708bf931c3d3"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "8949e8d826c0242579a08566ad3b909fe1773eca889a1f7a656ca9027a3991c6",
+        "size_in_bytes": 1681,
+        "sha256_in_prefix": "8949e8d826c0242579a08566ad3b909fe1773eca889a1f7a656ca9027a3991c6"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "15a3e722908a394291e7f94903958135eb2f88d8849b20f95728aa2e1d09a548",
+        "size_in_bytes": 84,
+        "sha256_in_prefix": "15a3e722908a394291e7f94903958135eb2f88d8849b20f95728aa2e1d09a548"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+        "size_in_bytes": 11359,
+        "sha256_in_prefix": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens-3.0.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "9c90f07920fbfcd0613a547773c6e428930a33ea719404bc2b287c19c093d9d9",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "9c90f07920fbfcd0613a547773c6e428930a33ea719404bc2b287c19c093d9d9"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b40563bd0b7c5a840bb75e65f5ac67bc536bd0854211424840af253af9a68a80",
+        "size_in_bytes": 963,
+        "sha256_in_prefix": "b40563bd0b7c5a840bb75e65f5ac67bc536bd0854211424840af253af9a68a80"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "614d34d0cc909187ad53156041e9199ea103c6dd3dd6d802fde2edd669bb7436",
+        "size_in_bytes": 559,
+        "sha256_in_prefix": "614d34d0cc909187ad53156041e9199ea103c6dd3dd6d802fde2edd669bb7436"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/astroid_compat.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "8bd5ba08ae4c1cfcfb43f825dac4ab3cb9ed7a7bed8139f87710cf021c333c79",
+        "size_in_bytes": 627,
+        "sha256_in_prefix": "8bd5ba08ae4c1cfcfb43f825dac4ab3cb9ed7a7bed8139f87710cf021c333c79"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/asttokens.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "6acb8f4a2ac1299bde8b0146e256657bcdab4dbaa0c57e8fd75b6ca01e22f95b",
+        "size_in_bytes": 19479,
+        "sha256_in_prefix": "6acb8f4a2ac1299bde8b0146e256657bcdab4dbaa0c57e8fd75b6ca01e22f95b"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/line_numbers.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fd3e9b19e8d619b8cc5b552fcacb12cbae8728c3cfdf2b1086632ba9547ecef",
+        "size_in_bytes": 3788,
+        "sha256_in_prefix": "1fd3e9b19e8d619b8cc5b552fcacb12cbae8728c3cfdf2b1086632ba9547ecef"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/mark_tokens.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "cf409e1c1aa3166eed489d5ad19eb45262343c20e097de9371977869ce2b699a",
+        "size_in_bytes": 25350,
+        "sha256_in_prefix": "cf409e1c1aa3166eed489d5ad19eb45262343c20e097de9371977869ce2b699a"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/util.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "509a38567a93f52c8d723ce5d0c14528f94707a4eed9c83825990421b60ebfa9",
+        "size_in_bytes": 22229,
+        "sha256_in_prefix": "509a38567a93f52c8d723ce5d0c14528f94707a4eed9c83825990421b60ebfa9"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/__pycache__/version.cpython-312.pyc",
+        "path_type": "hardlink",
+        "sha256": "5636498b5a739e70deaae48dd88115cd1a904f25408f55fc1a1dc60ab9bf837f",
+        "size_in_bytes": 172,
+        "sha256_in_prefix": "5636498b5a739e70deaae48dd88115cd1a904f25408f55fc1a1dc60ab9bf837f"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/astroid_compat.py",
+        "path_type": "hardlink",
+        "sha256": "8a569505159c1e943764b05206cf6eb14c272d6dceadf9fab0cf3d70c37cccd2",
+        "size_in_bytes": 586,
+        "sha256_in_prefix": "8a569505159c1e943764b05206cf6eb14c272d6dceadf9fab0cf3d70c37cccd2"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/asttokens.py",
+        "path_type": "hardlink",
+        "sha256": "7d992caaf3fcd698791df3310aec94030488015fec156930eaa1ab68d76931f5",
+        "size_in_bytes": 17295,
+        "sha256_in_prefix": "7d992caaf3fcd698791df3310aec94030488015fec156930eaa1ab68d76931f5"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/line_numbers.py",
+        "path_type": "hardlink",
+        "sha256": "87959f4b692cebd163f00692e9bd0cb0e232805be7a189f07aea5849f863a3a6",
+        "size_in_bytes": 3184,
+        "sha256_in_prefix": "87959f4b692cebd163f00692e9bd0cb0e232805be7a189f07aea5849f863a3a6"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/mark_tokens.py",
+        "path_type": "hardlink",
+        "sha256": "cc1fbc7fd350d50367a1bd2df69e2c0e5c39662236520ffbb13ccd8f72b579da",
+        "size_in_bytes": 20338,
+        "sha256_in_prefix": "cc1fbc7fd350d50367a1bd2df69e2c0e5c39662236520ffbb13ccd8f72b579da"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/util.py",
+        "path_type": "hardlink",
+        "sha256": "0cebc3a81d28fa1acf9e56e8f598928de5e32af183ceb993f03bfc062560cc5b",
+        "size_in_bytes": 17442,
+        "sha256_in_prefix": "0cebc3a81d28fa1acf9e56e8f598928de5e32af183ceb993f03bfc062560cc5b"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/asttokens/version.py",
+        "path_type": "hardlink",
+        "sha256": "60a5ebaf927b755da7ed985a46fd2d8a0ca5443b5f3aebc90bd638a2e159a73a",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "60a5ebaf927b755da7ed985a46fd2d8a0ca5443b5f3aebc90bd638a2e159a73a"
+      }
+    ]
+  },
+  "link": {
+    "source": "/Users/chandanp/miniconda3/pkgs/asttokens-3.0.2-py312hca03da5_0",
+    "type": 1
+  }
+}
